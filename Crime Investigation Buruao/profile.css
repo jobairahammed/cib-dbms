@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.profile{
+    width: 100%;
+}
+
+.abmis{
+    display:flex;
+}
+
+.about{
+    width: 50%;
+    height: 69vh;
+    background-image: linear-gradient(aqua, #0c0221);
+}
+
+.missions{   
+    width: 50%;
+    height: 69vh;
+    background-color: black;
+}
+
+
+td, tr, th{
+    color: #fff;
+    border: 2px solid aquamarine;
+    padding: 7px;
+}
+
+.photo{
+    width: 200px;
+    height: 200px;
+    border: 2px solid black;
+    margin: auto;
+    margin-top: -350px;
+    border-radius: 50%;
+    z-index: 50;
+}
+
+.photo img{
+    width: 200px;
+    height: 220px;
+    border-radius: 50%;
+    border: 2px solid aquamarine;
+    backdrop-filter: blur(60px);
+}

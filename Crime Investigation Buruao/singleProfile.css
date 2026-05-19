@@ -1,0 +1,39 @@
+.intropic{
+    display: flex;
+    justify-content: space-between;
+}
+
+.profile{
+    background-color: white;
+    padding: 15px;
+}
+
+.intropic .pic img{
+    height: 468px;
+    border: 5px solid #000;
+    border-radius: 20px;
+}
+
+.intropic h1{
+    font-size: 50px;
+}
+
+.intropic h3{
+    font-size: 25px;
+}
+
+hr{
+    border: 2px solid black;
+    width: 60%;
+}
+
+i{
+    color: grey;
+    margin-top: 3px;
+}
+
+.intro p{
+    font-size: 20px;
+    margin-top: 10px;
+    font-weight: bold;
+}

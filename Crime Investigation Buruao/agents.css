@@ -1,0 +1,45 @@
+body{
+    background-color: #000;
+}
+
+.Agents, .Missions{
+    text-align: center;
+    color: #fff;
+}
+
+.agents_table, .mission_table{
+    margin: auto;
+    color: #fff;
+    border: 3px solid aquamarine;
+} 
+
+td, th, tr{
+    border: 3px solid aquamarine; 
+    padding: 2px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;   
+}
+
+button{
+    cursor: pointer;
+    background-color: transparent;
+    border: 3px solid aqua;
+    border-radius: 7px;
+    color: aquamarine;
+}
+
+button:hover{
+    color: #000;
+    background-color: aquamarine;
+}
+
+h1{
+    font-size: 40px;
+    font-family: 'Times New Roman', Times, serif;
+    color: aquamarine;
+}
+
+.tableImage{
+    height: 25px;
+    width: 17px;
+}
